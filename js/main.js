@@ -10,4 +10,4 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 const heroArt=document.querySelector('.hero-art');
 if(heroArt && matchMedia('(pointer:fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches){heroArt.addEventListener('pointermove',e=>{const r=heroArt.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5;const y=(e.clientY-r.top)/r.height-.5;heroArt.style.transform=`translate3d(${x*18}px,${y*18}px,0) rotateX(${-y*5}deg) rotateY(${x*5}deg)`;});heroArt.addEventListener('pointerleave',()=>heroArt.style.transform='');}
 const form=document.querySelector('#project-form');
-if(form){form.addEventListener('submit',e=>{e.preventDefault();const status=document.querySelector('#form-status');status.className='form-status notice';status.textContent='The form design is ready. Submission will be activated when Catalyst connects its shared project inbox or form service.';});}
+if(form){form.addEventListener('submit',e=>{e.preventDefault();const status=document.querySelector('#form-status');status.className='form-status notice';status.textContent='Online project submissions are temporarily unavailable. Please check back soon.';});}
